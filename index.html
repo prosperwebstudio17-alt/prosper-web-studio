@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Prosper Web Studio</title>
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+html{
+scroll-behavior:smooth;
+}
+body{
+background:#f5f7fb;
+color:#333;
+line-height:1.6;
+}
+nav{
+background:rgba(10,78,161,0.95);
+backdrop-filter:blur(10px);
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(10,78,161,.8),rgba(10,78,161,.8));
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+color:white;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero{
+height:90vh;
+background:
+linear-gradient(rgba(10,78,161,.8),rgba(10,78,161,.8)),
+url("images/logo.png");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+color:white;
+}
+
+.btn{
+background:#ff9800;
+padding:15px 35px;
+border-radius:40px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+display:inline-block;
+transition:.3s;
+}
+
+.btn:hover{
+background:#e68900;
+transform:translateY(-5px) scale(1.05);
+box-shadow:0 0 20px rgba(255,152,0,0.7);
+}
+
+section{
+padding:80px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:36px;
+margin-bottom:40px;
+color:#0a4ea1;
+}
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+width:60px;
+height:60px;
+background:#25D366;
+color:white;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+transition:.3s;
+z-index:9999;
+}
+
+.whatsapp:hover{
+transform:scale(1.1);
+background:#1ebe5d;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+    <img src="images/logo.png" alt="Prosper Web Studio Logo" style="height:60px;">
+</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div>
+<img src="images/logo.png" alt="Prosper Web Studio Logo" style="width:220px;max-width:90%;margin-bottom:25px;">
+<h1>Professional Websites That Grow Your Business</h1>
+
+<p>I build fast, modern and mobile-friendly websites for businesses.</p>
+
+<a href="#contact" class="btn">Hire Me</a>
+
+</div>
+
+</section>
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<p style="text-align:center;max-width:800px;margin:auto;font-size:20px;">
+Hi! I'm the founder of <b>Prosper Web Studio</b>. I create beautiful, fast, and responsive websites that help businesses attract more customers and grow online.
+</p>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">My Services</h2>
+
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:25px;">
+
+<div style="background:white;padding:30px;border-radius:15px;width:300px;box-shadow:0 5px 15px rgba(0,0,0,.1);">
+<h3>💻 Business Websites</h3>
+<p>Professional websites for companies and local businesses.</p>
+</div>
+
+<div style="background:white;padding:30px;border-radius:15px;width:300px;box-shadow:0 5px 15px rgba(0,0,0,.1);">
+<h3>🚀 Landing Pages</h3>
+<p>High-converting landing pages for advertising campaigns.</p>
+</div>
+
+<div style="background:white;padding:30px;border-radius:15px;width:300px;box-shadow:0 5px 15px rgba(0,0,0,.1);">
+<h3>🎨 Website Redesign</h3>
+<p>Modern redesigns for old websites.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="portfolio">
+
+<h2 class="section-title">Portfolio</h2>
+
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:25px;">
+
+<div style="background:#0a4ea1;color:white;padding:40px;border-radius:15px;width:300px;text-align:center;">
+Restaurant Website
+</div>
+
+<div style="background:#1976d2;color:white;padding:40px;border-radius:15px;width:300px;text-align:center;">
+Barbershop Website
+</div>
+
+<div style="background:#0a4ea1;color:white;padding:40px;border-radius:15px;width:300px;text-align:center;">
+Fashion Store
+</div>
+
+</div>
+
+</section>
+<section id="contact">
+
+<h2 class="section-title">Contact Me</h2>
+
+<p style="text-align:center;font-size:20px;">
+📧
+<a href="mailto:prosperwebstudio17@gmail.com">
+prosperwebstudio17@gmail.com
+</a>
+</p>
+
+<br>
+
+<p style="text-align:center;font-size:20px;">
+📞
+<a href="tel:+2349035475981">
+0903 547 5981
+</a>
+</p>
+
+<br>
+
+<div style="text-align:center;">
+<a href="mailto:prosperwebstudio17@gmail.com" class="btn">
+Hire Me
+</a>
+</div>
+
+</section>
+
+<footer style="background:#0a4ea1;color:white;text-align:center;padding:30px;margin-top:50px;">
+<p>© 2026 Prosper Web Studio. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.querySelector(".btn").addEventListener("click", function(){
+    console.log("Thanks for visiting Prosper Web Studio!");
+});
+</script>
+<a href="https://api.whatsapp.com/send?phone=2349035475981" class="whatsapp">
+    💬
+</a>
+</body>
+</html>
